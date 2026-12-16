@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="VideoFactory, an internal audiovisual production and editorial research system operated by Digital Coda LLC.">
+<title>VideoFactory | Digital Coda LLC</title>
+<style>
+:root {
+  color-scheme: dark;
+  --bg: #080d18;
+  --panel: #111a2b;
+  --accent: #38bdf8;
+  --text: #f1f5f9;
+  --muted: #94a3b8;
+  --border: #233047;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.7;
+}
+.container {
+  max-width: 1120px;
+  margin: auto;
+  padding: 0 28px;
+}
+header {
+  border-bottom: 1px solid var(--border);
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 22px 0;
+}
+.logo {
+  font-size: 25px;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+.logo span { color: var(--accent); }
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+a:hover { text-decoration: underline; }
+nav a { margin-left: 18px; font-size: 14px; }
+.hero {
+  padding: 90px 0 65px;
+  background: radial-gradient(ellipse at top right, #132b46, transparent 65%);
+}
+.eyebrow {
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+h1 {
+  font-size: clamp(40px, 7vw, 72px);
+  line-height: 1.1;
+  letter-spacing: -3px;
+  max-width: 850px;
+  margin: 22px 0;
+}
+h2 {
+  font-size: 28px;
+  letter-spacing: -0.6px;
+}
+h3 { margin-top: 0; }
+p { color: var(--muted); }
+.hero p {
+  font-size: 19px;
+  max-width: 740px;
+}
+.status {
+  display: inline-block;
+  border: 1px solid #28516b;
+  background: #102335;
+  color: #7dd3fc;
+  padding: 8px 16px;
+  border-radius: 30px;
+  font-size: 12px;
+  margin-top: 18px;
+}
+section { padding: 35px 0; }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
+  gap: 18px;
+}
+.card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 26px;
+}
+.number {
+  color: var(--accent);
+  font-size: 13px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+.notice {
+  background: var(--panel);
+  border-left: 3px solid var(--accent);
+  border-radius: 6px;
+  padding: 24px 28px;
+}
+code { color: #7dd3fc; }
+footer {
+  margin-top: 50px;
+  padding: 35px 0;
+  border-top: 1px solid var(--border);
+  font-size: 13px;
+}
+footer a { margin-right: 20px; }
+@media (max-width: 600px) {
+  .hero { padding: 55px 0 35px; }
+  nav a { margin-left: 0; margin-right: 14px; }
+  h1 { letter-spacing: -1.5px; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <nav>
+      <div class="logo">Video<span>Factory</span></div>
+      <div>
+        <a href="index.html">Home</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<div class="hero">
+  <div class="container">
+    <div class="eyebrow">Digital Coda LLC</div>
+    <h1>Intelligent audiovisual production.</h1>
+    <p>
+      VideoFactory is a proprietary internal system designed
+      to support editorial research, content planning and
+      original audiovisual production through automated
+      workflows and quality control.
+    </p>
+    <div class="status">
+      PRIVATE INTERNAL APPLICATION
+    </div>
+  </div>
+</div>
+
+<div class="container">
+
+<section>
+  <h2>System overview</h2>
+  <div class="grid">
+
+    <article class="card">
+      <div class="number">01 / DISCOVERY</div>
+      <h3>Content Discovery</h3>
+      <p>
+        Identification of publicly available topics and
+        editorial opportunities using authorized data sources.
+      </p>
+    </article>
+
+    <article class="card">
+      <div class="number">02 / RESEARCH</div>
+      <h3>Editorial Research</h3>
+      <p>
+        Research workflows designed to evaluate sources,
+        factual accuracy and original editorial approaches.
+      </p>
+    </article>
+
+    <article class="card">
+      <div class="number">03 / PRODUCTION</div>
+      <h3>Audiovisual Production</h3>
+      <p>
+        Original scripts, narration, visual assets,
+        subtitles and automated video rendering.
+      </p>
+    </article>
+
+    <article class="card">
+      <div class="number">04 / CONTROL</div>
+      <h3>Quality Assurance</h3>
+      <p>
+        Production validation, media rights checks and
+        editorial review before publication.
+      </p>
+    </article>
+
+  </div>
+</section>
+
+<section>
+  <h2>YouTube API Services</h2>
+
+  <p>
+    VideoFactory integrates YouTube Data API v3 for
+    internal editorial research and retrieval of publicly
+    available video and channel information.
+  </p>
+
+  <div class="card">
+    <h3>Implemented API methods</h3>
+    <ul>
+      <li><code>search.list</code> — Video discovery.</li>
+      <li><code>videos.list</code> — Public video information.</li>
+      <li><code>channels.list</code> — Public channel information.</li>
+    </ul>
+    <p>
+      The current integration uses API key authentication.
+      It does not require external users to authorize access
+      to their Google accounts.
+    </p>
+    <p>
+      Advanced derived metrics are subject to applicable
+      YouTube API policies and any required authorization.
+      Automated YouTube video uploading is not currently
+      implemented.
+    </p>
+  </div>
+
+  <p>
+    YouTube is a third-party service. VideoFactory is not
+    affiliated with, endorsed by or sponsored by YouTube
+    or Google.
+  </p>
+
+  <p>
+    <a href="https://www.youtube.com/t/terms">
+      YouTube Terms of Service
+    </a>
+    &nbsp; | &nbsp;
+    <a href="https://policies.google.com/privacy">
+      Google Privacy Policy
+    </a>
+  </p>
+</section>
+
+<section>
+  <h2>Application access</h2>
+  <div class="notice">
+    <strong>Internal company tool</strong>
+    <p>
+      VideoFactory operates in a private, locally hosted
+      environment managed by Digital Coda LLC.
+      It is not distributed or sold to external users
+      and does not provide a public login interface.
+    </p>
+    <p>
+      This website provides public information and
+      compliance documentation. It does not provide
+      access to the internal production infrastructure.
+    </p>
+  </div>
+</section>
+
+<section>
+  <h2>Legal and privacy information</h2>
+  <div class="grid">
+    <article class="card">
+      <h3>Privacy Policy</h3>
+      <p>
+        Information about data collection, processing,
+        storage and privacy practices.
+      </p>
+      <a href="privacy.html">Read Privacy Policy</a>
+    </article>
+    <article class="card">
+      <h3>Terms of Service</h3>
+      <p>
+        Conditions governing this website and the
+        operation of VideoFactory.
+      </p>
+      <a href="terms.html">Read Terms of Service</a>
+    </article>
+  </div>
+</section>
+
+<section>
+  <h2>Operator</h2>
+  <p>
+    VideoFactory is developed and operated by
+    <strong>Digital Coda LLC</strong>.
+  </p>
+  <a href="https://digitalcoda.io">
+    Visit Digital Coda
+  </a>
+</section>
+
+</div>
+</main>
+
+<footer>
+  <div class="container">
+    <div>
+      <a href="index.html">Home</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+    </div>
+    <p>
+      &copy; 2026 Digital Coda LLC. All rights reserved.
+    </p>
+    <p>VideoFactory — Official Information Website</p>
+  </div>
+</footer>
+
+</body>
+</html>
